@@ -1,0 +1,5 @@
+name: AnchorDano
+version: '${project.version}'
+main: br.anchor.AnchorDanoPlugin
+api-version: '26.1'
+description: Duplica o dano da explosao da respawn anchor

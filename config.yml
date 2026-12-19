@@ -1,0 +1,4 @@
+# Multiplicador do dano da explosao da anchor (2.0 = dobro)
+multiplicador: 2.0
+# Distancia maxima (em blocos) da anchor para o dano ser multiplicado
+raio: 12
